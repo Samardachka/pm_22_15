@@ -19,11 +19,13 @@
   },
   "homepage": "https://github.com/Samardachka/pm_22_15#readme",
   "devDependencies": {
+    "bootstrap": "^5.3.9",
     "browser-sync": "^3.0.4",
     "gulp": "^5.0.1",
     "gulp-clean-css": "^4.3.0",
     "gulp-file-include": "^2.3.0",
     "gulp-imagemin": "^9.2.0",
+    "gulp-rename": "^2.1.0",
     "gulp-sass": "^6.0.1",
     "gulp-uglify": "^3.0.2",
     "sass": "^1.105.1"

@@ -1,0 +1,20 @@
+// Кольори
+$dark-color: #212529;
+$text-color: #0c0c0c;
+$white-color: #ffffff;
+$bg-light: #f8f9fa;
+
+// Шрифти
+$font-main: 'Poppins', sans-serif;
+$font-size-base: 14px;
+
+// Відступи (для математики)
+$base-padding: 16px;
+
+
+// ДЕМОНСТРАЦІЯ МІКСИНУ (Mixin) - залишаємо його тут!
+@mixin reset-margin {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}

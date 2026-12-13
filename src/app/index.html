@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.min.css">
+</head>
+<!-- 1. ОСЬ ТУТ сірий фон (наш "стіл") -->
+<body class="bg-secondary bg-opacity-10">
+    
+    <!-- 2. ОСЬ ТУТ білий аркуш (наше резюме) -->
+    <div class="container bg-white mt-4 mb-5 shadow-sm" style="max-width: 840px; max-height: 1100px;  padding: 0;">
+        <div class="row g-0"> 
+            
+            <!-- 3. Колонки БЕЗ фону (прозорі), щоб було видно білий аркуш -->
+            <div class="col-md-5 p-4">
+                @@include('components/header.html')
+                @@include('components/sidebar.html')
+            </div>
+
+            <div class="col-md-7">
+                @@include('components/about.html')
+                <div class="ps-0 pe-4">
+                    @@include('components/main-content.html')
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

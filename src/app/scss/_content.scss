@@ -1,0 +1,57 @@
+@use 'variables' as *;
+// Базовий клас
+.base-title {
+    background-color: $dark-color;
+    color: $white-color;
+    padding: 4px 10px;
+}
+
+.toggle-arrow {
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0 4px;
+  margin-top: 20px;
+  transition: transform 0.25s ease;
+  cursor: pointer;
+
+  &.rotated {
+    transform: rotate(180deg);
+  }
+}
+// Наслідування стилів (@extend - вимога лаби)
+.section-title {
+    @extend .base-title;
+    //font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 16px;
+    margin-top: 24px;
+}
+.about-box {
+    padding: 2.2rem 1.75rem 2.4rem;
+  
+}
+
+.about-text {
+    padding-left: 0.5rem;
+    word-spacing: 0.15px;
+}
+.section-title {
+   letter-spacing: 0.9px;
+}
+
+// Робимо смужки навичок тонкими і чорними
+.progress {
+    height: 6px; 
+    background-color: #e9ecef;
+}
+
+.progress-bar {
+    background-color: $dark-color !important;
+}
+
+// Відступи для тексту в Experience
+.main-content-section p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}

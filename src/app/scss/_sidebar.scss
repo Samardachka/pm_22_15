@@ -1,0 +1,22 @@
+@use 'variables' as *;
+.contact-section {
+    padding: $base-padding * 2;
+   
+}
+
+.sidebar-title {
+    //font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 3px 30px 3px 10px; 
+    display: inline-block; 
+    background-color: $dark-color;
+    color: $white-color;
+    margin-bottom: 20px;
+    border: 1px solid #000;
+}
+
+.custom-contact-list .list-group-item {
+    background-color: transparent;
+    border-color: #e9ecef !important;
+}
