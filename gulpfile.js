@@ -42,6 +42,13 @@ return src('src/app/imgs/**/*', { encoding: false })
 .pipe(browserSync.stream());
 }
 
+// Копіювання JSON-даних
+function dataJson() {
+  return src('src/app/data/**/*.json')
+    .pipe(dest('dist/data'))
+    .pipe(browserSync.stream());
+}
+
 // 5. Копіювання CSS Bootstrap
 function copyBootstrapCss() {
 return src('node_modules/bootstrap/dist/css/bootstrap.min.css')
@@ -66,9 +73,10 @@ watch('src/app//*.html', html);
 watch('src/app/scss/**/*.scss', styles);
 watch('src/app/js/**/.js', scripts);
 watch('src/app/imgs/**/*', images);
+watch('src/app/data/**/*.json', dataJson);
 }
 
 exports.default = series(
-parallel(copyBootstrapCss, copyBootstrapJs, html, styles, scripts, images),
+parallel(copyBootstrapCss, copyBootstrapJs, html, styles, scripts, images, dataJson),
 serve
 );

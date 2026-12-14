@@ -1,0 +1,11 @@
+{
+  "firstName": "Jhon",
+  "lastName": "Parker",
+  "softwareSkills": [
+    { "name": "Adobe Photoshop", "level": 80 },
+    { "name": "Adobe Illustrator", "level": 90 },
+    { "name": "Adobe Indesign", "level": 79 },
+    { "name": "Microsoft Office", "level": 90 },
+    { "name": "MS Powerpoint", "level": 76 }
+  ]
+}
